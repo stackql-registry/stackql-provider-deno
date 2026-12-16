@@ -15,6 +15,7 @@ description: Query, deploy and manage Deno Deploy apps, revisions, layers, envir
 custom_edit_url: null
 image: /img/stackql-deno-provider-featured-image.png
 id: 'provider-intro'
+softwareApplication: true
 ---
 
 import CopyableCode from '@site/src/components/CopyableCode/CopyableCode';
