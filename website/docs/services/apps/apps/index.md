@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage deno resources using SQL
+description: "Query, deploy and manage the apps resource in the deno apps service using SQL"
 custom_edit_url: null
 image: /img/stackql-deno-provider-featured-image.png
 ---
@@ -83,7 +83,7 @@ The following fields are returned by `SELECT` queries:
 <tr>
     <td><CopyableCode code="slug" /></td>
     <td><code>string</code></td>
-    <td>Human-readable app slug. App slugs must be 3–32 characters long, may contain only lowercase letters, numbers, and hyphens, cannot contain underscores, must not start or end with a hyphen, must not have consecutive hyphens in positions 3 and 4, and cannot be a reserved slug.</td>
+    <td>Human-readable app slug</td>
 </tr>
 <tr>
     <td><CopyableCode code="updated_at" /></td>
@@ -127,7 +127,7 @@ The following fields are returned by `SELECT` queries:
 <tr>
     <td><CopyableCode code="slug" /></td>
     <td><code>string</code></td>
-    <td>Human-readable app slug. App slugs must be 3–32 characters long, may contain only lowercase letters, numbers, and hyphens, cannot contain underscores, must not start or end with a hyphen, must not have consecutive hyphens in positions 3 and 4, and cannot be a reserved slug.</td>
+    <td>Human-readable app slug</td>
 </tr>
 <tr>
     <td><CopyableCode code="updated_at" /></td>

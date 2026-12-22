@@ -107,6 +107,14 @@ Plan limits found on the way: `POST /v2/domains` returns `400 CUSTOM_DOMAIN_LIMI
 
 The API returned transient `502 Server Error` pages twice during the session (app create, deploy); a retry succeeded.
 
+## 15. Spec refresh 2026-12-22
+
+The spec-drift job (issue #5) flagged a changed `/v2/openapi.json` (still `info.version` 2.0.0). `make spec build test docs` accepted it with no change to the scripts or the mapping:
+
+- Same 23 paths and 34 operations; no operation added, removed or renamed, so `all_services.csv` and the SQL surface are unchanged (5 services, 12 resources, 34 methods).
+- 10 operations and 24 schemas changed upstream, all compatible: environment variable values are limited to 128000 UTF-8 bytes (`maxLength` 65536 -> 128000 on the five env var schemas); the `level`, `status` and `step` filters on runtime logs, revision lists and build logs are plain query parameters (the `deepObject` style is gone); optional parameters no longer declare `required: false`; the app slug rules moved out of the `slug` descriptions.
+- Offline 40/40 and the meta-route gate pass on stackql v1.2.1139.
+
 ## Open
 
 - `revisions.update` (`retention: indefinite`) is an enterprise opt-in and was not exercised.
