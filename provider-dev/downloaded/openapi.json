@@ -114,8 +114,8 @@
           },
           "value": {
             "type": "string",
-            "maxLength": 65536,
-            "description": "The environment variable value"
+            "maxLength": 128000,
+            "description": "The environment variable value. Limited to 128000 UTF-8 bytes; maxLength counts characters, so a value of multi-byte characters is rejected below it."
           },
           "secret": {
             "type": "boolean",
@@ -146,8 +146,8 @@
           },
           "value": {
             "type": "string",
-            "maxLength": 65536,
-            "description": "The environment variable value"
+            "maxLength": 128000,
+            "description": "The environment variable value. Limited to 128000 UTF-8 bytes; maxLength counts characters, so a value of multi-byte characters is rejected below it."
           }
         },
         "required": [
@@ -195,8 +195,8 @@
           },
           "value": {
             "type": "string",
-            "maxLength": 65536,
-            "description": "New value for the variable"
+            "maxLength": 128000,
+            "description": "New value for the variable. Limited to 128000 UTF-8 bytes; maxLength counts characters, so a value of multi-byte characters is rejected below it."
           },
           "secret": {
             "type": "boolean",
@@ -249,8 +249,8 @@
               "dynamic",
               "static"
             ],
-            "description": "`dynamic` runs a Deno process; `static` serves pre-built files",
-            "type": "string"
+            "type": "string",
+            "description": "`dynamic` runs a Deno process; `static` serves pre-built files"
           },
           "entrypoint": {
             "type": "string",
@@ -292,8 +292,8 @@
               "fresh",
               "lume"
             ],
-            "description": "Framework preset. Mutually exclusive with `runtime`",
-            "type": "string"
+            "type": "string",
+            "description": "Framework preset. Mutually exclusive with `runtime`"
           },
           "install": {
             "description": "Custom install command. Omit to skip the install step",
@@ -341,8 +341,8 @@
               "fresh",
               "lume"
             ],
-            "description": "Framework preset used for this build",
-            "type": "string"
+            "type": "string",
+            "description": "Framework preset used for this build"
           },
           "install": {
             "description": "Install command. Null if skipped",
@@ -387,9 +387,9 @@
                   "utf-8",
                   "base64"
                 ],
+                "type": "string",
                 "default": "utf-8",
-                "description": "Content encoding",
-                "type": "string"
+                "description": "Content encoding"
               },
               "content": {
                 "type": "string",
@@ -477,8 +477,8 @@
               "warn",
               "error"
             ],
-            "description": "Log severity level",
-            "type": "string"
+            "type": "string",
+            "description": "Log severity level"
           },
           "message": {
             "type": "string",
@@ -571,8 +571,8 @@
                       "cancelled",
                       "errored"
                     ],
-                    "description": "Terminal stage status",
-                    "type": "string"
+                    "type": "string",
+                    "description": "Terminal stage status"
                   },
                   "start": {
                     "type": "string",
@@ -654,8 +654,8 @@
                       "cancelled",
                       "errored"
                     ],
-                    "description": "Terminal stage status",
-                    "type": "string"
+                    "type": "string",
+                    "description": "Terminal stage status"
                   },
                   "start": {
                     "type": "string",
@@ -738,8 +738,8 @@
                           "cancelled",
                           "errored"
                         ],
-                        "description": "Terminal stage status",
-                        "type": "string"
+                        "type": "string",
+                        "description": "Terminal stage status"
                       },
                       "start": {
                         "type": "string",
@@ -838,8 +838,8 @@
                           "cancelled",
                           "errored"
                         ],
-                        "description": "Terminal stage status",
-                        "type": "string"
+                        "type": "string",
+                        "description": "Terminal stage status"
                       },
                       "start": {
                         "type": "string",
@@ -938,8 +938,8 @@
                           "cancelled",
                           "errored"
                         ],
-                        "description": "Terminal stage status",
-                        "type": "string"
+                        "type": "string",
+                        "description": "Terminal stage status"
                       },
                       "start": {
                         "type": "string",
@@ -1027,8 +1027,8 @@
                                     "cancelled",
                                     "errored"
                                   ],
-                                  "description": "Terminal stage status",
-                                  "type": "string"
+                                  "type": "string",
+                                  "description": "Terminal stage status"
                                 },
                                 "start": {
                                   "type": "string",
@@ -1130,8 +1130,8 @@
                                               "cancelled",
                                               "errored"
                                             ],
-                                            "description": "Terminal stage status",
-                                            "type": "string"
+                                            "type": "string",
+                                            "description": "Terminal stage status"
                                           },
                                           "start": {
                                             "type": "string",
@@ -1230,8 +1230,8 @@
                                             "cancelled",
                                             "errored"
                                           ],
-                                          "description": "Terminal stage status",
-                                          "type": "string"
+                                          "type": "string",
+                                          "description": "Terminal stage status"
                                         },
                                         "start": {
                                           "type": "string",
@@ -1329,8 +1329,8 @@
                                         "cancelled",
                                         "errored"
                                       ],
-                                      "description": "Terminal stage status",
-                                      "type": "string"
+                                      "type": "string",
+                                      "description": "Terminal stage status"
                                     },
                                     "start": {
                                       "type": "string",
@@ -1414,8 +1414,8 @@
                                             "cancelled",
                                             "errored"
                                           ],
-                                          "description": "Terminal stage status",
-                                          "type": "string"
+                                          "type": "string",
+                                          "description": "Terminal stage status"
                                         },
                                         "start": {
                                           "type": "string",
@@ -1592,8 +1592,8 @@
               "warn",
               "error"
             ],
-            "description": "Log severity level",
-            "type": "string"
+            "type": "string",
+            "description": "Log severity level"
           },
           "message": {
             "type": "string",
@@ -1688,8 +1688,8 @@
                     "time",
                     "number"
                   ],
-                  "description": "Field value type.",
-                  "type": "string"
+                  "type": "string",
+                  "description": "Field value type."
                 }
               },
               "required": [
@@ -1801,7 +1801,7 @@
           },
           "slug": {
             "type": "string",
-            "description": "Human-readable app slug. App slugs must be 3–32 characters long, may contain only lowercase letters, numbers, and hyphens, cannot contain underscores, must not start or end with a hyphen, must not have consecutive hyphens in positions 3 and 4, and cannot be a reserved slug."
+            "description": "Human-readable app slug"
           },
           "labels": {
             "$ref": "#/components/schemas/Labels",
@@ -1882,7 +1882,7 @@
           },
           "slug": {
             "type": "string",
-            "description": "Human-readable app slug. App slugs must be 3–32 characters long, may contain only lowercase letters, numbers, and hyphens, cannot contain underscores, must not start or end with a hyphen, must not have consecutive hyphens in positions 3 and 4, and cannot be a reserved slug."
+            "description": "Human-readable app slug"
           },
           "labels": {
             "$ref": "#/components/schemas/Labels",
@@ -1952,8 +1952,8 @@
               "succeeded",
               "failed"
             ],
-            "description": "Current revision lifecycle status",
-            "type": "string"
+            "type": "string",
+            "description": "Current revision lifecycle status"
           },
           "failure_reason": {
             "description": "Reason for failure, or null if not failed",
@@ -2021,8 +2021,8 @@
               "auto",
               "indefinite"
             ],
-            "description": "Garbage-collection policy for this revision. `auto` follows the normal inactivity-based cleanup; `indefinite` exempts the revision from automatic deletion. Only available to enterprise organizations that have opted in to revision retention — contact Deno support to enable it. Absent for organizations without the feature, which cannot set it. Retention only guards against automatic deletion: explicitly deleting the revision, or deleting its app, always succeeds regardless.",
-            "type": "string"
+            "type": "string",
+            "description": "Garbage-collection policy for this revision. `auto` follows the normal inactivity-based cleanup; `indefinite` exempts the revision from automatic deletion. Only available to enterprise organizations that have opted in to revision retention — contact Deno support to enable it. Absent for organizations without the feature, which cannot set it. Retention only guards against automatic deletion: explicitly deleting the revision, or deleting its app, always succeeds regardless."
           },
           "timelines": {
             "type": "array",
@@ -2100,8 +2100,8 @@
               "succeeded",
               "failed"
             ],
-            "description": "Current revision lifecycle status",
-            "type": "string"
+            "type": "string",
+            "description": "Current revision lifecycle status"
           },
           "failure_reason": {
             "description": "Reason for failure, or null if not failed",
@@ -2142,8 +2142,8 @@
               "auto",
               "indefinite"
             ],
-            "description": "Garbage-collection policy (`auto` or `indefinite`). Only present for enterprise organizations opted in to revision retention.",
-            "type": "string"
+            "type": "string",
+            "description": "Garbage-collection policy (`auto` or `indefinite`). Only present for enterprise organizations opted in to revision retention."
           }
         },
         "required": [
@@ -2289,7 +2289,7 @@
           },
           "slug": {
             "type": "string",
-            "description": "Human-readable app slug. App slugs must be 3–32 characters long, may contain only lowercase letters, numbers, and hyphens, cannot contain underscores, must not start or end with a hyphen, must not have consecutive hyphens in positions 3 and 4, and cannot be a reserved slug."
+            "description": "Human-readable app slug"
           },
           "layer_position": {
             "type": "integer",
@@ -2354,8 +2354,8 @@
               "pending",
               "manual"
             ],
-            "description": "Aggregate state of the most recent TLS provisioning attempt.",
-            "type": "string"
+            "type": "string",
+            "description": "Aggregate state of the most recent TLS provisioning attempt."
           },
           "message": {
             "type": "string",
@@ -2378,8 +2378,8 @@
               "automatic",
               "manual"
             ],
-            "description": "`automatic` for ACME-provisioned certificates, `manual` for user-uploaded ones",
-            "type": "string"
+            "type": "string",
+            "description": "`automatic` for ACME-provisioned certificates, `manual` for user-uploaded ones"
           },
           "subject_alt_names": {
             "type": "array",
@@ -2397,8 +2397,8 @@
               "rsa-3072",
               "rsa-4096"
             ],
-            "description": "Private key algorithm",
-            "type": "string"
+            "type": "string",
+            "description": "Private key algorithm"
           },
           "not_valid_before": {
             "type": "string",
@@ -2444,8 +2444,8 @@
               "wildcard_only",
               "base_and_wildcard"
             ],
-            "description": "Whether the domain covers the apex, a wildcard, or both",
-            "type": "string"
+            "type": "string",
+            "description": "Whether the domain covers the apex, a wildcard, or both"
           },
           "verification_token": {
             "type": "string",
@@ -2668,7 +2668,7 @@
             "properties": {
               "slug": {
                 "type": "string",
-                "description": "App slugs must be 3–32 characters long, may contain only lowercase letters, numbers, and hyphens, cannot contain underscores, must not start or end with a hyphen, must not have consecutive hyphens in positions 3 and 4, and cannot be a reserved slug."
+                "description": "Slug of an existing app"
               }
             },
             "required": [
@@ -2712,8 +2712,8 @@
               "failed",
               "deleted"
             ],
-            "description": "Provisioning status of the database",
-            "type": "string"
+            "type": "string",
+            "description": "Provisioning status of the database"
           },
           "created_at": {
             "type": "string",
@@ -2752,8 +2752,8 @@
               "denokv",
               "prisma"
             ],
-            "description": "Database engine type",
-            "type": "string"
+            "type": "string",
+            "description": "Database engine type"
           },
           "connection": {
             "description": "Non-sensitive connection metadata. Credentials are never returned",
@@ -3041,8 +3041,7 @@
                     "$ref": "#/components/schemas/Config",
                     "description": "Replace the entire deploy config"
                   }
-                },
-                "required": []
+                }
               }
             }
           }
@@ -3287,9 +3286,9 @@
                       "auto",
                       "indefinite"
                     ],
+                    "type": "string",
                     "default": "auto",
-                    "description": "Garbage-collection policy for the new revision. `auto` (the default) follows the normal inactivity-based cleanup; `indefinite` exempts it from automatic deletion. `indefinite` is only available to enterprise organizations that have opted in to revision retention — contact Deno support to enable it. For organizations without the feature, a deploy that sets `indefinite` fails with `403 REVISION_RETENTION_NOT_AVAILABLE`.",
-                    "type": "string"
+                    "description": "Garbage-collection policy for the new revision. `auto` (the default) follows the normal inactivity-based cleanup; `indefinite` exempts it from automatic deletion. `indefinite` is only available to enterprise organizations that have opted in to revision retention — contact Deno support to enable it. For organizations without the feature, a deploy that sets `indefinite` fails with `403 REVISION_RETENTION_NOT_AVAILABLE`."
                   }
                 },
                 "required": [
@@ -3334,7 +3333,6 @@
           {
             "name": "since",
             "in": "query",
-            "required": false,
             "schema": {
               "type": "string",
               "format": "date-time",
@@ -3346,7 +3344,6 @@
           {
             "name": "until",
             "in": "query",
-            "required": false,
             "schema": {
               "type": "string",
               "format": "date-time",
@@ -3436,11 +3433,9 @@
                 "warn",
                 "error"
               ],
-              "description": "Minimum log severity level",
-              "type": "string"
+              "type": "string",
+              "description": "Minimum log severity level"
             },
-            "style": "deepObject",
-            "explode": true,
             "allowEmptyValue": true,
             "allowReserved": true,
             "description": "Minimum log severity level"
@@ -3559,11 +3554,10 @@
                       "auto",
                       "indefinite"
                     ],
-                    "description": "The revision's garbage-collection policy (`auto` or `indefinite`)",
-                    "type": "string"
+                    "type": "string",
+                    "description": "The revision's garbage-collection policy (`auto` or `indefinite`)"
                   }
-                },
-                "required": []
+                }
               }
             }
           }
@@ -3660,7 +3654,6 @@
           {
             "name": "cursor",
             "in": "query",
-            "required": false,
             "schema": {
               "type": "string"
             },
@@ -3671,7 +3664,6 @@
           {
             "name": "limit",
             "in": "query",
-            "required": false,
             "schema": {
               "type": "integer",
               "minimum": 1,
@@ -3685,7 +3677,6 @@
           {
             "name": "status",
             "in": "query",
-            "required": false,
             "schema": {
               "enum": [
                 "skipped",
@@ -3694,11 +3685,9 @@
                 "succeeded",
                 "failed"
               ],
-              "description": "Filter revisions by status",
-              "type": "string"
+              "type": "string",
+              "description": "Filter revisions by status"
             },
-            "style": "deepObject",
-            "explode": true,
             "allowEmptyValue": true,
             "allowReserved": true,
             "description": "Filter by revision status"
@@ -3775,7 +3764,6 @@
           {
             "name": "step",
             "in": "query",
-            "required": false,
             "schema": {
               "enum": [
                 "preparing",
@@ -3783,11 +3771,9 @@
                 "building",
                 "deploying"
               ],
-              "description": "Filter logs by build step",
-              "type": "string"
+              "type": "string",
+              "description": "Filter logs by build step"
             },
-            "style": "deepObject",
-            "explode": true,
             "allowEmptyValue": true,
             "allowReserved": true,
             "description": "Filter logs by build step"
@@ -3795,7 +3781,6 @@
           {
             "name": "timeline",
             "in": "query",
-            "required": false,
             "schema": {
               "type": "string",
               "description": "Filter logs by timeline slug"
@@ -3898,8 +3883,7 @@
                     },
                     "description": "Hostnames to bind to this revision under the preview timeline. Every entry must fall under a domain your organization has already verified — either the verified domain itself (an apex hostname such as `my-domain.com` bound against the verified `my-domain.com`) or a subdomain of a verified wildcard domain (such as `my-app.my-org.deno.net` bound against the verified `*.my-org.deno.net`). A hostname that does not fall under any verified domain is rejected. The leading label of a subdomain may contain `{variable}` template expressions so the hostname resolves to a distinct value per revision. Template variables may appear only in the first label, may be combined with static text and with each other (e.g. `pr-{deno.revision.id}` or `{deno.app.slug}--{deno.revision.id}`), and must not contain a dot. The available variables are `{deno.revision.id}`, `{deno.app.slug}` (or its opaque equivalent `{deno.app.id}`), and `{deno.organization.id}`. A hostname always resolves to exactly one revision: binding is additive, but when a hostname is bound to multiple revisions the most recently created revision wins. To roll a hostname back to an older revision you must explicitly detach the newer revision(s) via `DELETE /revisions/{revision}/domains/{hostname}`."
                   }
-                },
-                "required": []
+                }
               }
             }
           }
@@ -4169,8 +4153,7 @@
                     },
                     "description": "Deep merge with existing environment variables"
                   }
-                },
-                "required": []
+                }
               }
             }
           }
@@ -4234,7 +4217,6 @@
           {
             "name": "cursor",
             "in": "query",
-            "required": false,
             "schema": {
               "type": "string"
             },
@@ -4245,7 +4227,6 @@
           {
             "name": "limit",
             "in": "query",
-            "required": false,
             "schema": {
               "type": "integer",
               "minimum": 1,

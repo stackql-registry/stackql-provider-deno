@@ -246,8 +246,8 @@ components:
             - base_only
             - wildcard_only
             - base_and_wildcard
-          description: Whether the domain covers the apex, a wildcard, or both
           type: string
+          description: Whether the domain covers the apex, a wildcard, or both
         verification_token:
           type: string
           description: Token to publish under `_acme-challenge.<domain>` for ownership verification
@@ -307,8 +307,8 @@ components:
           enum:
             - automatic
             - manual
-          description: '`automatic` for ACME-provisioned certificates, `manual` for user-uploaded ones'
           type: string
+          description: '`automatic` for ACME-provisioned certificates, `manual` for user-uploaded ones'
         subject_alt_names:
           type: array
           items:
@@ -322,8 +322,8 @@ components:
             - rsa-2048
             - rsa-3072
             - rsa-4096
-          description: Private key algorithm
           type: string
+          description: Private key algorithm
         not_valid_before:
           type: string
           description: ISO 8601 start of validity window
@@ -350,8 +350,8 @@ components:
             - failed
             - pending
             - manual
-          description: Aggregate state of the most recent TLS provisioning attempt.
           type: string
+          description: Aggregate state of the most recent TLS provisioning attempt.
         message:
           type: string
           description: Non-internal error detail when `code` is `failed`
