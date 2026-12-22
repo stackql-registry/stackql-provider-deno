@@ -166,7 +166,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td></td>
     <td><a href="#parameter-cursor"><code>cursor</code></a>, <a href="#parameter-limit"><code>limit</code></a>, <a href="#parameter-layer"><code>layer</code></a></td>
-    <td>List apps with optional filtering by labels or layer.&lt;br /&gt;&lt;br /&gt;Use `labels&#91;key&#93;=value` query parameters to filter by label values. Use `layer` to filter apps that reference a specific layer.</td>
+    <td>List apps with optional filtering by labels or layer.<br /><br />Use `labels&#91;key&#93;=value` query parameters to filter by label values. Use `layer` to filter apps that reference a specific layer.</td>
 </tr>
 <tr>
     <td><a href="#create"><CopyableCode code="create" /></a></td>
@@ -180,7 +180,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-app"><code>app</code></a></td>
     <td></td>
-    <td>All fields are optional. `labels` and `layers` replace the entire value. `env_vars` performs a deep merge with existing variables. `config` replaces the entire deploy config (no deep merge).&lt;br /&gt;&lt;br /&gt;Updating `layers` or `env_vars` will restart running isolates.</td>
+    <td>All fields are optional. `labels` and `layers` replace the entire value. `env_vars` performs a deep merge with existing variables. `config` replaces the entire deploy config (no deep merge).<br /><br />Updating `layers` or `env_vars` will restart running isolates.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -258,7 +258,7 @@ WHERE app = '{{ app }}' -- required
 </TabItem>
 <TabItem value="list">
 
-List apps with optional filtering by labels or layer.&lt;br /&gt;&lt;br /&gt;Use `labels&#91;key&#93;=value` query parameters to filter by label values. Use `layer` to filter apps that reference a specific layer.
+List apps with optional filtering by labels or layer.<br /><br />Use `labels&#91;key&#93;=value` query parameters to filter by label values. Use `layer` to filter apps that reference a specific layer.
 
 ```sql
 SELECT
@@ -375,7 +375,7 @@ updated_at
 >
 <TabItem value="update">
 
-All fields are optional. `labels` and `layers` replace the entire value. `env_vars` performs a deep merge with existing variables. `config` replaces the entire deploy config (no deep merge).&lt;br /&gt;&lt;br /&gt;Updating `layers` or `env_vars` will restart running isolates.
+All fields are optional. `labels` and `layers` replace the entire value. `env_vars` performs a deep merge with existing variables. `config` replaces the entire deploy config (no deep merge).<br /><br />Updating `layers` or `env_vars` will restart running isolates.
 
 ```sql
 UPDATE deno.apps.apps

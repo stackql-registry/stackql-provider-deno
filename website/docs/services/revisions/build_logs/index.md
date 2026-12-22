@@ -99,7 +99,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-revision"><code>revision</code></a></td>
     <td><a href="#parameter-step"><code>step</code></a>, <a href="#parameter-timeline"><code>timeline</code></a></td>
-    <td>Stream build logs for a revision.&lt;br /&gt;&lt;br /&gt;Supports both Server-Sent Events (SSE) (`Accept: text/event-stream`) and JSON Lines (`Accept: application/x-ndjson`) formats. Use the `Accept` header to specify the desired format.&lt;br /&gt;&lt;br /&gt;The stream remains open during active builds and closes when the build completes.</td>
+    <td>Stream build logs for a revision.<br /><br />Supports both Server-Sent Events (SSE) (`Accept: text/event-stream`) and JSON Lines (`Accept: application/x-ndjson`) formats. Use the `Accept` header to specify the desired format.<br /><br />The stream remains open during active builds and closes when the build completes.</td>
 </tr>
 </tbody>
 </table>
@@ -145,7 +145,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Stream build logs for a revision.&lt;br /&gt;&lt;br /&gt;Supports both Server-Sent Events (SSE) (`Accept: text/event-stream`) and JSON Lines (`Accept: application/x-ndjson`) formats. Use the `Accept` header to specify the desired format.&lt;br /&gt;&lt;br /&gt;The stream remains open during active builds and closes when the build completes.
+Stream build logs for a revision.<br /><br />Supports both Server-Sent Events (SSE) (`Accept: text/event-stream`) and JSON Lines (`Accept: application/x-ndjson`) formats. Use the `Accept` header to specify the desired format.<br /><br />The stream remains open during active builds and closes when the build completes.
 
 ```sql
 SELECT

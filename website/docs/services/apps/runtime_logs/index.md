@@ -109,7 +109,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-app"><code>app</code></a></td>
     <td><a href="#parameter-start"><code>start</code></a>, <a href="#parameter-end"><code>end</code></a>, <a href="#parameter-revision_id"><code>revision_id</code></a>, <a href="#parameter-level"><code>level</code></a>, <a href="#parameter-query"><code>query</code></a>, <a href="#parameter-cursor"><code>cursor</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>Query historical runtime logs, or stream them using Server-Sent Events or JSONL.&lt;br /&gt;&lt;br /&gt;When `end` is specified, returns paginated JSON.&lt;br /&gt;When `end` is omitted, streams logs in real-time using SSE or JSONL.&lt;br /&gt;&lt;br /&gt;Requesting `Accept: application/json` without `end` will return an error.</td>
+    <td>Query historical runtime logs, or stream them using Server-Sent Events or JSONL.<br /><br />When `end` is specified, returns paginated JSON.<br />When `end` is omitted, streams logs in real-time using SSE or JSONL.<br /><br />Requesting `Accept: application/json` without `end` will return an error.</td>
 </tr>
 </tbody>
 </table>
@@ -180,7 +180,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Query historical runtime logs, or stream them using Server-Sent Events or JSONL.&lt;br /&gt;&lt;br /&gt;When `end` is specified, returns paginated JSON.&lt;br /&gt;When `end` is omitted, streams logs in real-time using SSE or JSONL.&lt;br /&gt;&lt;br /&gt;Requesting `Accept: application/json` without `end` will return an error.
+Query historical runtime logs, or stream them using Server-Sent Events or JSONL.<br /><br />When `end` is specified, returns paginated JSON.<br />When `end` is omitted, streams logs in real-time using SSE or JSONL.<br /><br />Requesting `Accept: application/json` without `end` will return an error.
 
 ```sql
 SELECT
