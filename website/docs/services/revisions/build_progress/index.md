@@ -99,7 +99,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-revision"><code>revision</code></a></td>
     <td></td>
-    <td>Stream revision build progress. The stream ends when the revision&lt;br /&gt;reaches a terminal state (`succeeded`, `failed`, or `skipped`).&lt;br /&gt;&lt;br /&gt;Supports both JSONL (`Accept: application/x-ndjson`) and SSE (`Accept: text/event-stream`)&lt;br /&gt;formats via the `Accept` header.</td>
+    <td>Stream revision build progress. The stream ends when the revision<br />reaches a terminal state (`succeeded`, `failed`, or `skipped`).<br /><br />Supports both JSONL (`Accept: application/x-ndjson`) and SSE (`Accept: text/event-stream`)<br />formats via the `Accept` header.</td>
 </tr>
 </tbody>
 </table>
@@ -135,7 +135,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-Stream revision build progress. The stream ends when the revision&lt;br /&gt;reaches a terminal state (`succeeded`, `failed`, or `skipped`).&lt;br /&gt;&lt;br /&gt;Supports both JSONL (`Accept: application/x-ndjson`) and SSE (`Accept: text/event-stream`)&lt;br /&gt;formats via the `Accept` header.
+Stream revision build progress. The stream ends when the revision<br />reaches a terminal state (`succeeded`, `failed`, or `skipped`).<br /><br />Supports both JSONL (`Accept: application/x-ndjson`) and SSE (`Accept: text/event-stream`)<br />formats via the `Accept` header.
 
 ```sql
 SELECT

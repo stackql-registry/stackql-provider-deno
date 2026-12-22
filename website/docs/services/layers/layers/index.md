@@ -169,7 +169,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-layer"><code>layer</code></a></td>
     <td></td>
-    <td>Get a layer by ID or slug.&lt;br /&gt;&lt;br /&gt;Slugs cannot contain underscores; IDs always do.</td>
+    <td>Get a layer by ID or slug.<br /><br />Slugs cannot contain underscores; IDs always do.</td>
 </tr>
 <tr>
     <td><a href="#list"><CopyableCode code="list" /></a></td>
@@ -190,7 +190,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="update" /></td>
     <td><a href="#parameter-layer"><code>layer</code></a></td>
     <td></td>
-    <td>Update a layer. This is the key operation for bulk environment variable updates.&lt;br /&gt;&lt;br /&gt;All fields are optional. `env_vars` performs a deep merge with existing variables: update by ID, update by key+contexts match, or create new. Set `delete: true` to remove a variable.&lt;br /&gt;&lt;br /&gt;Running isolates will restart to pick up the new configuration.</td>
+    <td>Update a layer. This is the key operation for bulk environment variable updates.<br /><br />All fields are optional. `env_vars` performs a deep merge with existing variables: update by ID, update by key+contexts match, or create new. Set `delete: true` to remove a variable.<br /><br />Running isolates will restart to pick up the new configuration.</td>
 </tr>
 <tr>
     <td><a href="#delete"><CopyableCode code="delete" /></a></td>
@@ -249,7 +249,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="get">
 
-Get a layer by ID or slug.&lt;br /&gt;&lt;br /&gt;Slugs cannot contain underscores; IDs always do.
+Get a layer by ID or slug.<br /><br />Slugs cannot contain underscores; IDs always do.
 
 ```sql
 SELECT
@@ -369,7 +369,7 @@ updated_at
 >
 <TabItem value="update">
 
-Update a layer. This is the key operation for bulk environment variable updates.&lt;br /&gt;&lt;br /&gt;All fields are optional. `env_vars` performs a deep merge with existing variables: update by ID, update by key+contexts match, or create new. Set `delete: true` to remove a variable.&lt;br /&gt;&lt;br /&gt;Running isolates will restart to pick up the new configuration.
+Update a layer. This is the key operation for bulk environment variable updates.<br /><br />All fields are optional. `env_vars` performs a deep merge with existing variables: update by ID, update by key+contexts match, or create new. Set `delete: true` to remove a variable.<br /><br />Running isolates will restart to pick up the new configuration.
 
 ```sql
 UPDATE deno.layers.layers

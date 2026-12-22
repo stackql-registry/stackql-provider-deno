@@ -89,7 +89,7 @@ The following methods are available for this resource:
     <td><CopyableCode code="select" /></td>
     <td><a href="#parameter-layer"><code>layer</code></a></td>
     <td><a href="#parameter-cursor"><code>cursor</code></a>, <a href="#parameter-limit"><code>limit</code></a></td>
-    <td>List apps that reference this layer.&lt;br /&gt;&lt;br /&gt;The `layer_position` indicates the index in each app's `layers` array.</td>
+    <td>List apps that reference this layer.<br /><br />The `layer_position` indicates the index in each app's `layers` array.</td>
 </tr>
 </tbody>
 </table>
@@ -135,7 +135,7 @@ Parameters can be passed in the `WHERE` clause of a query. Check the [Methods](#
 >
 <TabItem value="list">
 
-List apps that reference this layer.&lt;br /&gt;&lt;br /&gt;The `layer_position` indicates the index in each app's `layers` array.
+List apps that reference this layer.<br /><br />The `layer_position` indicates the index in each app's `layers` array.
 
 ```sql
 SELECT
